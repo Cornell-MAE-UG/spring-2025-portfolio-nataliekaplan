@@ -19,6 +19,10 @@ Mechanical engineering student with a strong foundation in prototyping, dynamics
 
 #### Education
 - **Cornell University**  
+  *Master of Engineering in Mechanical Engineering*  
+  GPA: - | Graduation: December, 2027 
+
+- **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
   GPA: 3.9/4.0 | Graduation: May, 2027 
 
@@ -67,7 +71,7 @@ Mechanical engineering student with a strong foundation in prototyping, dynamics
 
 #### Work Experience
 - **Cornell University - Peer Advisor**  
-  [August, 2024] - Present  
+  [August, 2024] - [November 2026]  
   - Guiding a class of 20 first year engineering students through their transition to Cornell
   - Co-planning the first-year Engineering Seminar with another peer advisor and a faculty instructor to strategically organize and facilitate the logistics of the 10-week curriculum
   - Mentoring, building connections with, and providing insight in solidarity with first-year students as they transition to the college and the Cornell community
