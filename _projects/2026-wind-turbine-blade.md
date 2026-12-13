@@ -13,6 +13,7 @@ Our four-person team designed and tested a small wind turbine blade to maximize 
   <br>
   <em>Figure 1. Blade data from previous experiments, used to inform our design.</em>
 </div>
+<br>
 
 We used experimental data from existing blade designs to guide our geometry, shown above. Compared with the cambered baseline, Blade 7, we retained the NACA 4412 airfoil while reducing taper and twist. Our blade’s chord decreased by 40% from root to tip, and its pitch varied along the span to account for changes in relative airflow. I helped interpret the reference data and select these features. I also developed a MATLAB blade element model that used local blade geometry and airfoil coefficients to estimate rotor torque and blade bending stress across a range of operating conditions. The blade CAD and a photo of the fabricated blade are shown below. 
 
@@ -20,14 +21,15 @@ We used experimental data from existing blade designs to guide our geometry, sho
   <div style="display:flex; justify-content:center; gap:16px;">
     <img src="{{ "/assets/images/blade-cad.png" | relative_url }}"
          alt="Blade CAD model"
-         style="width:48%; height:250px; object-fit:contain;">
+         style="width:48%; height:300px; object-fit:contain;">
     <img src="{{ "/assets/images/blade-resin.png" | relative_url }}"
          alt="Fabricated blade"
-         style="width:48%; height:250px; object-fit:contain;">
+         style="width:48%; height:300px; object-fit:contain;">
   </div>
   <br>
   <em>Figure 2. Blade CAD model (left) and fabricated resin blade (right).</em>
 </div>
+<br>
 
 I wrote the testing protocol and helped the team carry out wind-tunnel tests at nominal wind speeds of 3, 4, and 5 m/s. We measured wind speed with a Pitot-static system and recorded rotational speed and calibrated brake torque through LabVIEW. By progressively increasing brake load, we measured power across different rotor speeds and constructed power curves. During testing, I documented observations and photographed the setup; afterward, I helped analyze and communicate the results in our final presentation.
 
