@@ -36,8 +36,9 @@ I wrote the testing protocol and helped the team carry out wind-tunnel tests at 
 The turbine produced approximately 0.46 W near our intended operating condition, with higher measured power at lower RPM during the nominal 4 m/s test. Our highest recorded output was 1.91 W at approximately 1752 RPM during the nominal 5 m/s test. Testing stopped near the brake’s 2 W heat-dissipation limit before peak power could be established. The results, shown below, identified opportunities to better match operating speed to the blade geometry and highlighted the importance of selecting test equipment capable of measuring the full performance range. 
 
 <div style="text-align:center;">
-  <img src="{{ "/assets/images/blade-experimental-data" | relative_url }}" style="max-width:550px;">
+  <img src="{{ "/assets/images/blade-experimental-data.png" | relative_url }}" style="max-width:550px;">
   <br>
   <em>Figure 3. Max power was 1.91 W at 1751 RPM with 5 m/s wind. This is higher than our intended operating rotational speed and wind speed. However, we did not reach the maximum power due to torque brake limits.
 </em>
 </div>
+<br>
